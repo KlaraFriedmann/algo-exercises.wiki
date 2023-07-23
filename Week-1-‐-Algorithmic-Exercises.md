@@ -1,5 +1,9 @@
-Monday:
-Tuesday:
-Wednesday:
-Thursday:
-Friday:
+## Week 1 ‐ Algorithmic Exercises
+
+### Days
+
+* Monday:
+* Tuesday:
+* Wednesday:
+* Thursday:
+* Friday:
