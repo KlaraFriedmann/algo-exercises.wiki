@@ -1,4 +1,4 @@
-## Welcome to the algo-exercises wiki!
+# Welcome to the algo-exercises wiki!
 
 This wiki contains four algo exercises for each day that we'll be solving together. 
 
